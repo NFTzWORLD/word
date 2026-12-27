@@ -1,0 +1,57 @@
+{
+  "name": "NFTzWORLD WORD #124 — 0x007B",
+  "description": "0000000001111011 = 123 = 0x007B. Flip a bit. Full 16-bit word on the glass. Sixteen #CCFF00 squares. Glow red off / glow green on. 16-bit word. Place values 32768 down to 1. CCFF00 club. Flip a bit. Read base 2, base 10, and base 16. Starts at 0000000001111011 = 123 = 0x007B. Robinhood 4663.",
+  "image": "https://nftzworld.github.io/word/124.jpg",
+  "animation_url": "https://nftzworld.github.io/word/play-124.html",
+  "external_url": "https://opensea.io/NFTzWORLD",
+  "attributes": [
+    {
+      "trait_type": "Value",
+      "value": 123
+    },
+    {
+      "trait_type": "Binary",
+      "value": "0000000001111011"
+    },
+    {
+      "trait_type": "Hex",
+      "value": "0x007B"
+    },
+    {
+      "trait_type": "Decimal",
+      "value": "123"
+    },
+    {
+      "trait_type": "Emotion",
+      "value": "007B"
+    },
+    {
+      "trait_type": "Color",
+      "value": "Lime"
+    },
+    {
+      "trait_type": "Shape",
+      "value": "Word"
+    },
+    {
+      "trait_type": "Size",
+      "value": "Sixteen"
+    },
+    {
+      "trait_type": "Set",
+      "value": "Bits"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Word"
+    },
+    {
+      "trait_type": "Shop",
+      "value": "NFTzWORLD"
+    },
+    {
+      "trait_type": "Media",
+      "value": "HTML animation_url"
+    }
+  ]
+}

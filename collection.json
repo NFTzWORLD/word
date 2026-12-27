@@ -1,0 +1,8 @@
+{
+  "name": "NFTzWORLD WORD",
+  "description": "Sixteen #CCFF00 squares. Glow red off / glow green on. A full 16-bit word. Place values 32768 down to 1. CCFF00 club. Flip a bit. Read base 2, base 10, and base 16. One thousand twenty-four looks, 0x0000 through 0x03FF. Robinhood 4663.",
+  "external_url": "https://opensea.io/NFTzWORLD",
+  "seller_fee_basis_points": 500,
+  "fee_recipient": "0x6525e566c2aCcB41c933E127D3Becc84Edab8b15",
+  "image": "https://nftzworld.github.io/word/1.jpg"
+}
